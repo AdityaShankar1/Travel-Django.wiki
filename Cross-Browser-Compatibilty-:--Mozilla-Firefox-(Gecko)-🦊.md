@@ -1,10 +1,10 @@
-# 🌐 Browser Engine Deep-Dive: Firefox (Gecko) vs. Chromium
+# Browser Engine Deep-Dive: Firefox (Gecko) vs. Chromium
 While modern web development has largely converged on standards, the underlying engines that interpret our code such as Gecko/Quantum (Firefox) and Blink/V8 (Chrome/Opera/Edge) handle certain UI elements and security protocols differently.
 
-## 🎯 The "Why" Behind Firefox Compatibility
+## The "Why" Behind Firefox Compatibility
 In a world increasingly dominated by Chromium-based engines (Chrome, Edge, Brave, Opera), maintaining first-class support for Mozilla Firefox (Gecko) is a deliberate engineering choice.
 
-## 👥 Who is the Firefox User?:
+## Who is the Firefox User?:
 In case you're wondering "Who even uses Firefox these days?", you're not alone 😅
 
 I had the same doubt. Firefox's Market Share as of 2026 is approximately 2.2% to 2.3%.
@@ -24,7 +24,7 @@ Many tech-savvy users (the "early adopters" of an AI-integrated tool like this) 
 ### The Linux Community: 
 Firefox remains the default browser for most Linux distributions. To be truly "production-ready," Travel-Django must be accessible to the open-source community without requiring them to install proprietary-based engines.
 
-## 🏗️ The Engineering Context: Gecko vs. Blink
+## The Engineering Context: Gecko vs. Blink
 The Travel-Django frontend is built on Bootstrap CSS, which abstracts most cross-browser inconsistencies. 
 However, certain "leaf" elements—specifically those involving native OS interactions—remain under the control of the browser engine:
 
@@ -32,7 +32,7 @@ However, certain "leaf" elements—specifically those involving native OS intera
 
 **Blink (Chromium):** Often bundles additional utility buttons (like "Today" or "Clear") into native widgets to reduce user friction, sometimes at the cost of deviation from a "pure" minimal standard.
 
-## 📅 Native Element Rendering: The Calendar Widget
+## Native Element Rendering: The Calendar Widget
 
 One of the most visible differences occurs in the Booking Module.
 
@@ -46,7 +46,7 @@ In Firefox (Gecko), this button is absent by design.
 
 **Validation:** Our Django backend treats the incoming string from both browsers identically. Whether selected via a shortcut or a manual click, the POST data format remains standard.
 
-## 🔒 Security Posture & Credential Handling
+## Security Posture & Credential Handling
 As noted, Firefox’s Quantum engine implements a highly aggressive security warning system for non-TLS (HTTP) connections.
 
 The Insecure Password Warning:
@@ -58,7 +58,7 @@ Why Firefox is Different: Unlike Chrome, which typically marks the URL bar as "N
 
 **System Integrity:** This is a UI-level warning only. It does not interfere with the Django CSRF (Cross-Site Request Forgery) tokens or the PBKDF2 password hashing happening on the PostgreSQL backend.
 
-## 📊 Performance on SpiderMonkey
+## Performance on SpiderMonkey
 Firefox’s JavaScript engine, SpiderMonkey, handled my Ollama (Phi 3.8) API responses and Leaflet.js rendering well. 
 
 ## Screenshots of Pages in FireFox:
