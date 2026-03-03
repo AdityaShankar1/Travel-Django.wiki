@@ -11,6 +11,8 @@ Built with a focus on the SOLID and GRASP design patterns, the codebase is modul
 
 **AI Engine:** Phi 3.8 running locally via Ollama (NLP-based rule-driven fallback if model unreachable).
 
+**Testing:** Playwright E2E
+
 **Frontend:** Bootstrap CSS & Leaflet.js (Interactive Maps).
 
 **DevOps:** Dockerized environment with GitLab CI/CD pipelines.
