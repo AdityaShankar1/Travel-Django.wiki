@@ -6,7 +6,14 @@ In a world increasingly dominated by Chromium-based engines (Chrome, Edge, Brave
 
 ## 👥 Who is the Firefox User?:
 In case you're wondering "Who even uses Firefox these days?", you're not alone 😅
-I had the same doubt. Firefox's Market Share as of 2026 is approximately 2.2% to 2.3%, so with a roughly less than 2.5% market share, Firefox wasn't the first browser that came to mind when developing this, however, it is also essential to note that Firefox still represents a specific demographic (power users, privacy-first people, linux distros, etc.) and making it accessible to them, makes the app accessible to the widest possible audiences. Documenting for Firefox ensures we don't alienate high-value segments of the travel market:
+
+I had the same doubt. Firefox's Market Share as of 2026 is approximately 2.2% to 2.3%.
+
+With a roughly less than 2.5% market share, Firefox wasn't the first browser that came to mind when developing this. 
+
+However, it is also essential to note that Firefox still represents a specific demographic (power users, privacy-first people, linux distros, etc.) and making it accessible to them, makes the app accessible to the widest possible audiences. 
+
+Documenting for Firefox ensures we don't alienate high-value segments of the travel market:
 
 ### The Privacy-First Traveler: 
 Firefox users often prioritize data sovereignty. Given that Travel-Django handles personal booking data and location-based weather queries, supporting a browser that defaults to "Enhanced Tracking Protection" aligns with our user-centric design.
