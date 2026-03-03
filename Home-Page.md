@@ -7,7 +7,7 @@ Travel-Django is designed to solve the complexity of regional travel planning by
 Built with a focus on the SOLID and GRASP design patterns, the codebase is modular, making it easy to extend for other regions or integrate additional AI models.
 
 ## Core Tech Stack
-* **Backend: **Django (Python) & PostgreSQL + SQLite.
+* **Backend:** Django (Python) & PostgreSQL + SQLite.
 
 * **AI Engine:** Phi 3.8 running locally via Ollama (NLP-based rule-driven fallback if model unreachable).
 
@@ -15,7 +15,7 @@ Built with a focus on the SOLID and GRASP design patterns, the codebase is modul
 
 * **Testing:** Playwright
 
-* **DevOps: **Dockerized environment with GitLab CI/CD pipelines.
+* **DevOps:** Dockerized environment with GitLab CI/CD pipelines.
 
 ## 🏗️ System Architecture
 The application is structured into four primary layers to ensure a separation of concerns:
