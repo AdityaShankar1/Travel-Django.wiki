@@ -22,7 +22,7 @@ The application is structured into four primary layers to ensure a separation of
 
 * **The Intelligence Layer:** Handles communication with Ollama, applying custom hybrid rule-based guardrails to ensure output quality.
 
-* **The Data Layer: ** A strict PostgreSQL schema managing the Package -> Circuit -> Place hierarchy.
+* **The Data Layer:** A strict PostgreSQL schema managing the Package -> Circuit -> Place hierarchy.
 
 * **The Service Layer:** Manages external integrations like the OpenMeteo API for weather updates.
 
